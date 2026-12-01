@@ -1,7 +1,9 @@
+# Install with: pip install -r requirements.txt
 streamlit
 scikit-learn
 pandas
+numpy
 nltk
 joblib
-
--> All this Libraries must be installed on Your PC.
+feedparser
+requests

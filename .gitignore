@@ -1,0 +1,19 @@
+# Virtual environments & caches
+.venv/
+venv/
+.dist/
+__pycache__/
+*.pyc
+__MACOSX/
+
+# Large raw & processed datasets (exceed GitHub 100 MB limit)
+Data/
+Hindi_fake_news/
+Hindi_real_news/
+*.zip
+
+# Local / OS / editor junk
+Downloads.lnk
+tempCodeRunnerFile.py
+.DS_Store
+Thumbs.db
